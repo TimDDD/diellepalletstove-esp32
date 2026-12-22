@@ -15,7 +15,9 @@ Below is an overview of the working board setup:
 Components Used
 
 • Microcontroller: ESP8266 (Wemos D1 Mini)
-• Additional parts: (Optional: add resistors, optocouplers, or voltage regulators used on the board)
+• Additional parts: (rs232 to ttl)
+
+![Printplaat](20261215_123611.jpg)
 
 Installation
 
